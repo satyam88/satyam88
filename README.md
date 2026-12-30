@@ -8,6 +8,7 @@
 - 📈 **MLOps:** automated training, deployment, drift monitoring and retraining with MLflow, Airflow and KServe
 - 🔄 **Data engineering:** ETL pipelines with Apache Airflow and medallion architecture on Databricks
 - 🏗️ **Kubernetes platforms:** 90+ multi-tenant GitOps environments and 35+ clusters across EKS, AKS and RKE2
+- ⚙️ **DevOps:** CI/CD with GitHub Actions, Jenkins and Argo CD, plus infrastructure with Terraform and Packer
 - 🔐 **DevSecOps:** image scanning, SBOMs, Cosign signing and Kyverno policies
 - 🧪 **Working on now:** a proof of concept for self-hosted LLM inference on GPU nodes with vLLM and llm-d
 
@@ -24,6 +25,15 @@ These are personal and demo projects that show how I approach each area.
 | AI agents | **[Multi-agent invoice processing](https://github.com/satyam88/azure-foundry-multi-agent-invoice-processing)** | Microsoft Foundry agents explain problems, while fixed rules and people decide |
 | DevSecOps | **[Banking DevSecOps pipeline](https://github.com/satyam88/bank-devsecops-pipeline)** | Security scans on every pull request, SBOM, image signing, approvals and rollback |
 
+### ⚙️ DevOps and infrastructure
+
+| Area | Project | What it shows |
+|---|---|---|
+| GitOps CI/CD | **[CI pipeline](https://github.com/satyam88/multibranch-ci-pipeline)** and **[CD pipeline](https://github.com/satyam88/multibranch-cd-pipeline)** | GitHub Actions builds, scans and signs the image; Argo CD deploys it to dev, pre-prod and prod from Git |
+| Jenkins CI/CD | **[CI/CD on Kubernetes with Jenkins](https://github.com/satyam88/ci-cd-on-kubernetes-with-jenkins)** | Multibranch pipeline with Docker, Amazon ECR and Helm, approval before production and automatic rollback |
+| Terraform | **[Terraform modules for AWS](https://github.com/satyam88/terraform-aws-modules)** | Versioned modules for VPC, EKS, Karpenter, IAM roles, EFS, Route 53 and API Gateway |
+| Packer | **[Golden AMI for EKS worker nodes](https://github.com/satyam88/golden-ami-workernode-v1.35)** | Packer and GitHub Actions build a patched, hardened machine image |
+
 ### 🔄 Data engineering
 
 | Project | What it shows |
@@ -37,8 +47,6 @@ These are personal and demo projects that show how I approach each area.
 - [Agentic RAG customer support](https://github.com/satyam88/langgraph-agentic-rag-customer-support) with LangGraph
 - [Medical claims assistant](https://github.com/satyam88/aws-bedrock-multi-agent-med-claims-assistant) on Amazon Bedrock
 - [IT helpdesk agents](https://github.com/satyam88/azure-foundry-multi-agent-it-helpdesk) on Microsoft Foundry
-- [Terraform modules for EKS](https://github.com/satyam88/terraform-aws-modules)
-- [GitOps delivery](https://github.com/satyam88/multibranch-cd-pipeline) with Argo CD and signed images
 
 ## Tools I use
 
