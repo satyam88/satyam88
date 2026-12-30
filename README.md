@@ -32,6 +32,7 @@ These are personal and demo projects that show how I approach each area.
 | GitOps CI/CD | **[CI pipeline](https://github.com/satyam88/multibranch-ci-pipeline)** and **[CD pipeline](https://github.com/satyam88/multibranch-cd-pipeline)** | GitHub Actions builds, scans and signs the image; Argo CD deploys it to dev, pre-prod and prod from Git |
 | Jenkins CI/CD | **[CI/CD on Kubernetes with Jenkins](https://github.com/satyam88/ci-cd-on-kubernetes-with-jenkins)** | Multibranch pipeline with Docker, Amazon ECR and Helm, approval before production and automatic rollback |
 | Terraform | **[Terraform modules for AWS](https://github.com/satyam88/terraform-aws-modules)** | Versioned modules for VPC, EKS, Karpenter, IAM roles, EFS, Route 53 and API Gateway |
+| Terraform | **[AWS infrastructure deployment](https://github.com/satyam88/aws-infrastructure-stackholder)** | Uses those modules to deploy an EKS platform to AWS, with GitHub Actions for plan and apply, OIDC sign-in and S3 state |
 | Packer | **[Golden AMI for EKS worker nodes](https://github.com/satyam88/golden-ami-workernode-v1.35)** | Packer and GitHub Actions build a patched, hardened machine image |
 
 ### 🔄 Data engineering
